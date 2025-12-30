@@ -1,0 +1,45 @@
+# Environnement virtuel Python
+venv/
+env/
+ENV/
+.venv
+
+# Bibliothèques Arduino (ne pas versionner)
+libraries/
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Fichiers de données
+*.csv
+*.pkl
+*.h5
+*.model
+
+# Logs
+*.log
+
+# Images générées
+*.png
+*.jpg
+*.jpeg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Fichiers de configuration locaux
+.env
+config.local.py
+
